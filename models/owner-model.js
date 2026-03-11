@@ -2,11 +2,7 @@ const mongoose = require("mongoose");
 mongoose.connect("mongodb://127.0.0.1:27017/scatch");
 
 const ownerSchema = mongoose.Schema({
-    fullname: {
-     type:   String,
-     minlength: 3,
-     trim: true
-     },
+    fullname: String ,
     email : String ,
     password: String ,
    

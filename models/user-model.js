@@ -6,11 +6,12 @@ const userSchema = mongoose.Schema({
     email : String ,
     password: String ,
     contact: Number ,
-    isadmin: Boolean,
-    cart:{
-        type: Array ,
-        default:[]
-    } ,
+    // isadmin: Boolean,
+    cart:[{
+        type: mongoose.Schema.ObjectId,
+        // default:[]
+        ref: "product",
+    }],
     orders:{
         type: Array,
         default: []
